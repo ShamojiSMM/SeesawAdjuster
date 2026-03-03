@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+body {
+  padding-left: 16px;
+}
+
+#canvas {
+  display: block;
+  width: min(80%, 1920px);
+  border: 2px solid #444;
+  margin-bottom: 16px;
+}
+
+h2 {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+label {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+input {
+  margin-bottom: 8px;
+  height: 26px;
+  vertical-align: middle;
+}
+
+input[type="checkbox"] {
+  scale: 1.8;
+}
+
+input[type="number"] {
+  width: 80px;
+}
+
+#inputLineX, #inputLineY {
+  width: 60px;
+}
